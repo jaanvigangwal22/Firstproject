@@ -1,2 +1,3 @@
 # Firstproject
-This is mu first git repository
+This is my first git repository
+By- Jaanvi Gangwal
